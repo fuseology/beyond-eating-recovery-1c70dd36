@@ -18,6 +18,7 @@ export interface Answer {
   micro: string;
   body: AnswerBlock[];
   links: AnswerLink[];
+  serviceLinks: { href: string; label: string }[];
   related: [string, string];
   faqs: { q: string; a: string }[];
 }
@@ -63,6 +64,9 @@ export const answers: Answer[] = [
       "At Beyond Eating Recovery, our team can tell you about current availability when you call (360) 726-4141. We would rather give you a clear answer by phone than guess on a web page.",
     ],
     links: [CONDITIONS],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["first-eating-disorder-appointment", "online-vs-in-person-eating-disorder-therapy"],
     faqs: [
       { q: "Should I call more than one therapist?", a: "Yes. Calling several providers at once can save time. You can stop once you find a good fit." },
@@ -94,6 +98,10 @@ export const answers: Answer[] = [
       "Every office handles a first visit a little differently. At Beyond Eating Recovery, our team can explain our own intake steps when you call (360) 726-4141. Our in-person office is in Portland.",
     ],
     links: [APPROACH],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/faq#what-to-expect", label: "What to expect: our FAQ" },
+    ],
     related: ["therapist-or-dietitian-or-both", "will-eating-disorder-therapist-talk-about-weight"],
     faqs: [
       { q: "Will I be weighed at the first visit?", a: "Practices differ. You can ask about this before you book, and you can say what feels okay for you." },
@@ -127,6 +135,10 @@ export const answers: Answer[] = [
       "We do not list fees on this page. At Beyond Eating Recovery, our team can answer your questions about fees, insurance and payment by phone at (360) 726-4141.",
     ],
     links: [{ to: "/contact", label: "Contact our team with questions about fees and payment" }],
+    serviceLinks: [
+      { href: "/services#good-faith-estimate", label: "Good Faith Estimate information" },
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["does-insurance-cover-eating-disorder-therapy", "insurance-denied-eating-disorder-treatment"],
     faqs: [
       { q: "What is a superbill?", a: "It is a detailed receipt from your provider. You can send it to your insurance plan and ask to be paid back." },
@@ -160,6 +172,10 @@ export const answers: Answer[] = [
       "Appeals can be tiring. It is okay to ask a family member or friend to help with calls and forms. If you have questions about care while you sort this out, you can call Beyond Eating Recovery in Portland at (360) 726-4141.",
     ],
     links: [CONDITIONS],
+    serviceLinks: [
+      { href: "/contact#insurance-section", label: "Insurance information" },
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["does-insurance-cover-eating-disorder-therapy", "eating-disorder-therapy-cost-portland"],
     faqs: [
       { q: "Can I appeal an insurance denial?", a: "Yes. You are allowed to appeal. Your denial letter should explain how to start and when the deadline is." },
@@ -192,6 +208,10 @@ export const answers: Answer[] = [
       "We do not list insurance plans on this page. At Beyond Eating Recovery in Portland, our team can answer your insurance questions by phone at (360) 726-4141.",
     ],
     links: [{ to: "/contact", label: "Contact us with your insurance questions" }],
+    serviceLinks: [
+      { href: "/contact#insurance-section", label: "Insurance information" },
+      { href: "/services#dietitian-services", label: "Dietitian services at Beyond Eating Recovery" },
+    ],
     related: ["eating-disorder-therapy-cost-portland", "insurance-denied-eating-disorder-treatment"],
     faqs: [
       { q: "How do I find out what my plan covers?", a: "Call the member number on your insurance card and ask about therapy and nutrition counseling." },
@@ -226,6 +246,10 @@ export const answers: Answer[] = [
       "If any of this sounds like you, your worry counts. You do not need to reach a certain size to deserve care. At Beyond Eating Recovery in Portland, our approach is HAES®-informed, so care is not based on your size. You can call (360) 726-4141 to talk about what you are noticing.",
     ],
     links: [{ to: "/conditions/atypical-anorexia", label: "Learn about atypical anorexia, which can happen at any body size" }],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/services#dietitian-services", label: "Dietitian services at Beyond Eating Recovery" },
+    ],
     related: ["doctor-said-normal-weight-eating-disorder", "eating-disorder-or-bad-relationship-with-food"],
     faqs: [
       { q: "Do you have to be thin to have an eating disorder?", a: "No. Eating disorders happen in all body sizes." },
@@ -261,6 +285,9 @@ export const answers: Answer[] = [
       { to: "/conditions/atypical-anorexia", label: "Learn about atypical anorexia, which can happen at any body size" },
       { to: "/conditions/anorexia-nervosa", label: "Read about anorexia nervosa" },
     ],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["eating-disorder-not-underweight", "eating-disorder-or-bad-relationship-with-food"],
     faqs: [
       { q: "Can I ask for a second opinion?", a: "Yes. Asking for a second opinion is a normal thing to do." },
@@ -293,6 +320,10 @@ export const answers: Answer[] = [
       "You do not have to fix this alone, and you do not have to wait until it gets worse. Beyond Eating Recovery has an office in Portland. You can call our team at (360) 726-4141 to ask questions.",
     ],
     links: [{ to: "/conditions/binge-eating-disorder", label: "Learn about binge eating disorder and how we help" }],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/services#dietitian-services", label: "Dietitian services at Beyond Eating Recovery" },
+    ],
     related: ["eating-disorder-or-bad-relationship-with-food", "will-eating-disorder-therapist-talk-about-weight"],
     faqs: [
       { q: "Is binge eating a real eating disorder?", a: "Yes. Binge eating disorder is a recognized eating disorder." },
@@ -326,6 +357,10 @@ export const answers: Answer[] = [
       "You do not need to be sure before you reach out. At Beyond Eating Recovery in Portland, our team can talk with you about what you are noticing. Call (360) 726-4141.",
     ],
     links: [{ to: "/conditions/orthorexia", label: "Learn more about orthorexia" }],
+    serviceLinks: [
+      { href: "/services#dietitian-services", label: "Dietitian services at Beyond Eating Recovery" },
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["eating-disorder-or-bad-relationship-with-food", "therapist-or-dietitian-or-both"],
     faqs: [
       { q: "What is orthorexia?", a: "It is a pattern where the focus on eating \"right\" becomes rigid and starts to harm your life." },
@@ -352,6 +387,10 @@ export const answers: Answer[] = [
     links: [
       { to: "/conditions/disordered-eating", label: "Read about disordered eating" },
       { to: "/conditions/emotional-eating", label: "Read about emotional eating" },
+    ],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/services#dietitian-services", label: "Dietitian services at Beyond Eating Recovery" },
     ],
     related: ["eating-disorder-not-underweight", "when-healthy-eating-becomes-orthorexia"],
     faqs: [
@@ -387,6 +426,10 @@ export const answers: Answer[] = [
       "To ask which levels of care Beyond Eating Recovery provides, call our Portland office at (360) 726-4141. Our team can also talk with you about where to start.",
     ],
     links: [APPROACH],
+    serviceLinks: [
+      { href: "/services", label: "All our services" },
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["therapist-or-dietitian-or-both", "online-vs-in-person-eating-disorder-therapy"],
     faqs: [
       { q: "Who decides my level of care?", a: "A clinician decides together with you, based on your health and your daily life." },
@@ -426,6 +469,10 @@ export const answers: Answer[] = [
       "The team at Beyond Eating Recovery includes licensed therapists and dietitians. To ask what may fit you, call our Portland office at (360) 726-4141.",
     ],
     links: [APPROACH],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/services#dietitian-services", label: "Dietitian services at Beyond Eating Recovery" },
+    ],
     related: ["what-level-of-eating-disorder-care-do-i-need", "first-eating-disorder-appointment"],
     faqs: [
       { q: "What does a therapist help with?", a: "A therapist helps with thoughts, feelings and patterns around food and your body." },
@@ -459,6 +506,10 @@ export const answers: Answer[] = [
     links: [
       { to: "/body-shame", label: "Read about body shame and eating disorders" },
       APPROACH,
+    ],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/health-at-every-size", label: "Learn about Health At Every Size®" },
     ],
     related: ["first-eating-disorder-appointment", "eating-disorder-not-underweight"],
     faqs: [
@@ -498,6 +549,9 @@ export const answers: Answer[] = [
       "At Beyond Eating Recovery, our only in-person office is in Portland. Telehealth helps people in Vancouver, WA, and anyone who lives far from the office. To ask which option may fit you, call (360) 726-4141.",
     ],
     links: [{ to: "/contact", label: "Contact us about in-person or telehealth appointments" }],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["hard-to-find-eating-disorder-therapist-portland", "what-level-of-eating-disorder-care-do-i-need"],
     faqs: [
       { q: "Can I do eating disorder therapy online?", a: "Many people do well with telehealth. Some situations need in-person visits or more support." },
@@ -533,6 +587,9 @@ export const answers: Answer[] = [
       "You can also get advice for yourself. Beyond Eating Recovery has an office in Portland. Call (360) 726-4141 to ask how our team may be able to help.",
     ],
     links: [CONDITIONS],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["what-not-to-say-to-someone-with-an-eating-disorder", "loved-one-refuses-eating-disorder-help"],
     faqs: [
       { q: "When is a good time to bring it up?", a: "Choose a private, calm time. Avoid meals and arguments." },
@@ -574,6 +631,9 @@ export const answers: Answer[] = [
       "If you want to ask about support, you can call Beyond Eating Recovery in Portland at (360) 726-4141.",
     ],
     links: [CONDITIONS],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["how-to-talk-to-someone-about-an-eating-disorder", "loved-one-refuses-eating-disorder-help"],
     faqs: [
       { q: "Is it okay to say \"You look healthy\"?", a: "It is better not to. Comments on weight or appearance can hurt, even compliments." },
@@ -607,6 +667,9 @@ export const answers: Answer[] = [
       "To talk through your situation, call Beyond Eating Recovery at (360) 726-4141. Our office is in Portland.",
     ],
     links: [{ to: "/contact", label: "Contact our team for guidance about a loved one" }],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["how-to-talk-to-someone-about-an-eating-disorder", "what-not-to-say-to-someone-with-an-eating-disorder"],
     faqs: [
       { q: "Can I force an adult into treatment?", a: "No. You cannot force an adult, but you can stay connected and keep the door open." },
@@ -642,6 +705,9 @@ export const answers: Answer[] = [
       "Beyond Eating Recovery has a page about eating disorders in men, linked below. To ask about getting started, call our team at (360) 726-4141.",
     ],
     links: [{ to: "/conditions/men-eating-disorders", label: "Read about eating disorders in men" }],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["eating-disorder-not-underweight", "eating-disorder-help-for-athletes"],
     faqs: [
       { q: "Do men get eating disorders?", a: "Yes. Eating disorders in men are underdiagnosed, which means they often get missed." },
@@ -678,6 +744,10 @@ export const answers: Answer[] = [
       { to: "/conditions/athletes-eating-disorders", label: "Read about eating disorders in athletes" },
       { to: "/conditions/exercise-addiction", label: "Read about exercise addiction" },
     ],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/services#dietitian-services", label: "Dietitian services at Beyond Eating Recovery" },
+    ],
     related: ["eating-disorder-help-for-men-portland", "when-healthy-eating-becomes-orthorexia"],
     faqs: [
       { q: "Do I have to stop my sport to get help?", a: "Getting help does not mean you have to give up your sport. A clinician can talk with you about what your body and mind need." },
@@ -710,6 +780,9 @@ export const answers: Answer[] = [
       "We do not want to speak for every clinician on a web page. So please call (360) 726-4141 and ask our team about what matters to you.",
     ],
     links: [{ to: "/conditions/lgbtqia-eating-disorders", label: "Read our page about LGBTQIA+ eating disorders" }],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["will-eating-disorder-therapist-talk-about-weight", "hard-to-find-eating-disorder-therapist-portland"],
     faqs: [
       { q: "Can I ask a therapist about their LGBTQIA+ training?", a: "Yes. It is fair to ask about training and how they work before you start." },
@@ -741,6 +814,10 @@ export const answers: Answer[] = [
       "Care can make room for your whole life, not only what you eat. At Beyond Eating Recovery, our team includes licensed therapists and dietitians. Call (360) 726-4141 to ask questions.",
     ],
     links: [CONDITIONS],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+      { href: "/services#group-therapy", label: "Group therapy for eating disorders" },
+    ],
     related: ["eating-disorder-or-bad-relationship-with-food", "eating-disorder-not-underweight"],
     faqs: [
       { q: "Do I have to be in crisis to ask for help?", a: "No. You can reach out when things just feel heavy." },
@@ -782,6 +859,9 @@ export const answers: Answer[] = [
       "To ask which ages our team sees, call Beyond Eating Recovery at (360) 726-4141.",
     ],
     links: [CONDITIONS],
+    serviceLinks: [
+      { href: "/services#individual-therapy", label: "Individual eating disorder therapy in Portland" },
+    ],
     related: ["how-to-talk-to-someone-about-an-eating-disorder", "loved-one-refuses-eating-disorder-help"],
     faqs: [
       { q: "Are parents part of a teen's care?", a: "Yes. For minors, parents are part of the process." },

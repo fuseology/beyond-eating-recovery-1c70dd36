@@ -59,6 +59,13 @@ const AnswersHub = () => {
               <p className="text-lg text-foreground/80 leading-relaxed">
                 Looking for help with food and body struggles can bring up a lot of questions. These pages give short, plain answers. Pick the question that sounds most like yours. If you would like to talk with a person, our team is glad to hear from you.
               </p>
+              <p className="text-lg text-foreground/80 leading-relaxed mt-4">
+                <span className="font-semibold text-primary">Our services:</span>{" "}
+                <Link to="/services" className="text-accent underline hover:text-accent/80">
+                  Individual therapy, dietitian services and group therapy
+                </Link>
+                .
+              </p>
             </div>
           </div>
         </section>

@@ -92,6 +92,22 @@ const AnswerPage = () => {
               </div>
             </section>
 
+            {/* Service links */}
+            <section className="mb-12" data-testid="care-that-may-help">
+              <h2 className="text-3xl font-bold text-primary mb-6">Care that may help</h2>
+              <div className="bg-muted/50 rounded-lg p-6">
+                <ul className="space-y-3 text-lg">
+                  {answer.serviceLinks.map((link) => (
+                    <li key={link.href}>
+                      <Link to={link.href} className="text-accent underline hover:text-accent/80">
+                        {link.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
+
             {/* FAQ */}
             <section className="mb-12" data-testid="faq-block">
               <h2 className="text-3xl font-bold text-primary mb-6">Quick questions</h2>
