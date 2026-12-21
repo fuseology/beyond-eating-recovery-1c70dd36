@@ -87,7 +87,7 @@ const KrystalMcCleery = () => {
             <div className="md:col-span-3 space-y-6">
               <h1 className="text-4xl md:text-5xl font-bold text-[#1a428a] leading-tight">Krystal McCleery</h1>
               <p className="text-xl md:text-2xl text-[#f49a39] font-medium">Marriage and Family Therapy Intern</p>
-              <p className="text-sm text-[#333333]">Intern working under clinical supervision</p>
+              <span className="bg-white border-2 border-[#1a428a] text-[#1a428a] px-4 py-2 rounded-lg text-sm font-medium">Supervised by Anne Cuthbert, MA, LPC, LMHC</span>
               <p className="text-lg text-[#333333] leading-relaxed">{bio[0]}</p>
               <div className="flex flex-wrap gap-4">
                 <Button asChild className="bg-[#f49a39] hover:bg-[#e88b28] text-white px-6 py-3 text-lg">
