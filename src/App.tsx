@@ -56,6 +56,8 @@ import MoveTowardYourEmotions from "./pages/resources/MoveTowardYourEmotions";
 import Connect from "./pages/Connect";
 import SeoDiagnostics from "./pages/SeoDiagnostics";
 import PeerConsultationHour from "./pages/PeerConsultationHour";
+import AnswersHub from "./pages/answers/AnswersHub";
+import AnswerPage from "./pages/answers/AnswerPage";
 
 const queryClient = new QueryClient();
 
@@ -114,6 +116,8 @@ export const AppRoutes = () => (
       <Route path="/connect" element={<Connect />} />
       <Route path="/seo-diagnostics" element={<SeoDiagnostics />} />
       <Route path="/peer-consultation-hour" element={<PeerConsultationHour />} />
+      <Route path="/answers" element={<AnswersHub />} />
+      <Route path="/answers/:slug" element={<AnswerPage />} />
       {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
       <Route path="*" element={<NotFound />} />
     </Routes>

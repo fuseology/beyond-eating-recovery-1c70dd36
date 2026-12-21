@@ -1,6 +1,8 @@
 // Central route configuration for the app
 // Used by both React Router and sitemap generation
 
+import { answers } from '../data/answers';
+
 export interface ImageInfo {
   src: string;
   title: string;
@@ -116,6 +118,16 @@ export const routes: RouteConfig[] = [
 
   // Hub Page
   { path: '/connect', sourceFile: 'src/pages/Connect.tsx', priority: 0.8, changefreq: 'monthly' },
+
+  // Answers hub and answer pages
+  { path: '/answers', sourceFile: 'src/pages/answers/AnswersHub.tsx', priority: 0.8, changefreq: 'monthly', lastmod: '2026-12-21' },
+  ...answers.map((a): RouteConfig => ({
+    path: `/answers/${a.slug}`,
+    sourceFile: 'src/data/answers.ts',
+    priority: 0.7,
+    changefreq: 'monthly',
+    lastmod: '2026-12-21',
+  })),
 ];
 
 // Helper to get all images for sitemap generation

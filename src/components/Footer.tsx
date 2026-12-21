@@ -134,6 +134,11 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/answers" className="hover:text-white transition-colors">
+                  Answers
+                </Link>
+              </li>
+              <li>
                 <Link to="/peer-consultation-hour" className="hover:text-white transition-colors">
                   Peer Consultation Hour (for Clinicians)
                 </Link>
