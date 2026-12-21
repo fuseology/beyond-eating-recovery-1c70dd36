@@ -7,11 +7,11 @@ import Footer from "@/components/Footer";
 import NewsletterFooterSection from "@/components/NewsletterFooterSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { NAP_DATA, NAPAddress, NAPEmail, NAPPhone } from "@/components/NAPConsistency";
-import krystalImage from "@/assets/krystal-mccleery.webp.asset.json";
+import krystalImage from "@/assets/krystal-mccleery.webp";
 
 const title = "Krystal McCleery | Marriage and Family Therapy Intern";
 const canonical = "https://www.beyondeatingrecovery.com/about/krystal-mccleery";
-const imageUrl = `${NAP_DATA.website}${krystalImage.url}`;
+const imageUrl = `${NAP_DATA.website}${krystalImage}`;
 const description = "Krystal McCleery is a Marriage and Family Therapy Intern working on her MFT master's degree. Learn about her collaborative, evidence-based approach.";
 const bio = [
   "Through collaborative, evidence-based therapy, I help people, couples, and families break out of repetitive cycles. Mindfulness, communication skills, and strategies that focus on finding answers are all part of sessions that are tailored to your needs. I am a Marriage and Family Therapy intern, working on my MFT master's degree.",
@@ -77,7 +77,7 @@ const KrystalMcCleery = () => {
           <div className="grid md:grid-cols-5 gap-8 items-center">
             <div className="md:col-span-2">
               <img
-                src={krystalImage.url}
+                src={krystalImage}
                 alt="Krystal McCleery, Marriage and Family Therapy Intern"
                 width={855}
                 height={1000}

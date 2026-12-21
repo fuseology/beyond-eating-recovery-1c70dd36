@@ -22,7 +22,7 @@ import maryCooper from "@/assets/mary-cooper.webp";
 import emeryPederson from "@/assets/emery-pederson.webp";
 import mackenzieStracke from "@/assets/mackenzie-stracke.jpg";
 import ginaParisi from "@/assets/gina-parisi.webp";
-import krystalMcCleery from "@/assets/krystal-mccleery.webp.asset.json";
+import krystalMcCleery from "@/assets/krystal-mccleery.webp";
 import { NAP_DATA } from "@/components/NAPConsistency";
 
 const About = () => {
@@ -202,7 +202,7 @@ const About = () => {
     {
       name: "Krystal McCleery",
       title: "Marriage and Family Therapy Intern",
-      image: krystalMcCleery.url,
+      image: krystalMcCleery,
       alt: "Krystal McCleery, Marriage and Family Therapy Intern",
       link: "/about/krystal-mccleery",
       bio: "Through collaborative, evidence-based therapy, I help people, couples, and families break out of repetitive cycles. Mindfulness, communication skills, and strategies that focus on finding answers are all part of sessions that are tailored to your needs."

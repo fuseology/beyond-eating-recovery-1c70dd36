@@ -47,7 +47,6 @@ function escapeXml(str: string): string {
 
 // Convert asset path to public URL
 function assetToUrl(assetPath: string): string {
-  if (assetPath.startsWith("/__l5e/assets-v1/")) return `${SITE_URL}${assetPath}`;
   const filename = assetPath.split('/').pop() || '';
   return `${SITE_URL}/assets/${filename}`;
 }
