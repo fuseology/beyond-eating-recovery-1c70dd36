@@ -15,6 +15,7 @@ import {
 import { Check, ExternalLink, Heart, Unlock, Search } from "lucide-react";
 import anneCuthbertPhoto from "@/assets/anne-cuthbert-photo.jpg";
 import { CourseSchema } from "@/components/schemas";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const BattleOfTheBinge = () => {
   const courseLink = "https://battleofthebinge.com/";
@@ -32,7 +33,7 @@ const BattleOfTheBinge = () => {
       <CourseSchema
         name="Battle of the Binge"
         description="A 4-week self-study online course to break free from binge eating and emotional eating. Learn proven strategies to end the restrict-binge cycle, understand your emotional eating triggers, and make peace with food—without another diet."
-        providerName="Beyond Eating Recovery"
+        providerName={NAP_DATA.businessNameFull}
         providerUrl="https://www.beyondeatingrecovery.com"
         instructorName="Anne Cuthbert"
         instructorUrl="https://www.beyondeatingrecovery.com/about/anne-cuthbert"

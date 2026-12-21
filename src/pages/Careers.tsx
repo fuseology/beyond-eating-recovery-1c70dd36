@@ -18,6 +18,7 @@ import teamTrainingImage from "@/assets/team-training.webp";
 import officeSpaceImage from "@/assets/office-space.webp";
 import inclusiveWelcomeImage from "@/assets/inclusive-welcome.webp";
 import benefitsWellnessImage from "@/assets/benefits-wellness.webp";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const Careers = () => {
   const scrollToPositions = () => {
@@ -52,7 +53,7 @@ const Careers = () => {
               "employmentType": "CONTRACTOR",
               "hiringOrganization": {
                 "@type": "Organization",
-                "name": "Beyond Eating Recovery",
+                "name": NAP_DATA.businessNameFull,
                 "sameAs": "https://www.beyondeatingrecovery.com",
                 "logo": "https://www.beyondeatingrecovery.com/assets/beyond-eating-recovery-logo.png"
               },
@@ -88,7 +89,7 @@ const Careers = () => {
               "employmentType": "CONTRACTOR",
               "hiringOrganization": {
                 "@type": "Organization",
-                "name": "Beyond Eating Recovery",
+                "name": NAP_DATA.businessNameFull,
                 "sameAs": "https://www.beyondeatingrecovery.com",
                 "logo": "https://www.beyondeatingrecovery.com/assets/beyond-eating-recovery-logo.png"
               },
@@ -123,7 +124,7 @@ const Careers = () => {
               "employmentType": "CONTRACTOR",
               "hiringOrganization": {
                 "@type": "Organization",
-                "name": "Beyond Eating Recovery",
+                "name": NAP_DATA.businessNameFull,
                 "sameAs": "https://www.beyondeatingrecovery.com",
                 "logo": "https://www.beyondeatingrecovery.com/assets/beyond-eating-recovery-logo.png"
               },
@@ -159,7 +160,7 @@ const Careers = () => {
               "employmentType": "CONTRACTOR",
               "hiringOrganization": {
                 "@type": "Organization",
-                "name": "Beyond Eating Recovery",
+                "name": NAP_DATA.businessNameFull,
                 "sameAs": "https://www.beyondeatingrecovery.com",
                 "logo": "https://www.beyondeatingrecovery.com/assets/beyond-eating-recovery-logo.png"
               },

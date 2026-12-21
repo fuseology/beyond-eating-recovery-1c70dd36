@@ -10,6 +10,7 @@ import baileyImage from "@/assets/bailey-benn-new.webp";
 import rachelImage from "@/assets/rachel-bennett.webp";
 import kiandraImage from "@/assets/kiandra-cole.webp";
 import { Helmet } from "react-helmet";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const RachelBennett = () => {
   return (
@@ -39,7 +40,7 @@ const RachelBennett = () => {
             "image": "https://www.beyondeatingrecovery.com/rachel-bennett.webp",
             "worksFor": {
               "@type": "MedicalBusiness",
-              "name": "Beyond Eating Recovery",
+              "name": NAP_DATA.businessNameFull,
               "url": "https://www.beyondeatingrecovery.com",
               "address": {
                 "@type": "PostalAddress",

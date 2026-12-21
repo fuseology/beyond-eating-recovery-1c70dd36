@@ -25,7 +25,7 @@ const Index = () => {
       {
         "@type": "MedicalOrganization",
         "@id": `${NAP_DATA.website}/#organization`,
-        "name": NAP_DATA.businessName,
+        "name": NAP_DATA.businessNameFull,
         "alternateName": "Food Is Not The Enemy",
         "url": NAP_DATA.website,
         "logo": `${NAP_DATA.website}/logo.png`,
@@ -100,7 +100,7 @@ const Index = () => {
       {
         "@type": "LocalBusiness",
         "@id": `${NAP_DATA.website}/#localbusiness-portland`,
-        "name": `${NAP_DATA.businessName} - ${portland.city}`,
+        "name": NAP_DATA.businessNameFull,
         "image": `${NAP_DATA.website}/assets/office-space.webp`,
         "description": `Eating disorder treatment center in ${portland.city}, ${portland.stateFullName} offering compassionate therapy for anorexia, bulimia, binge eating disorder, and body image concerns.`,
         "url": NAP_DATA.website,
@@ -158,7 +158,7 @@ const Index = () => {
         "@type": "WebSite",
         "@id": `${NAP_DATA.website}/#website`,
         "url": NAP_DATA.website,
-        "name": NAP_DATA.businessName,
+        "name": NAP_DATA.businessNameFull,
         "description": "Portland & Vancouver eating disorder treatment center",
         "publisher": {
           "@id": `${NAP_DATA.website}/#organization`

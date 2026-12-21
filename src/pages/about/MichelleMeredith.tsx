@@ -6,6 +6,7 @@ import NewsletterFooterSection from "@/components/NewsletterFooterSection";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import michelleImage from "@/assets/michelle-meredith.png";
 import { Helmet } from "react-helmet";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const MichelleMeredith = () => {
   const billingQuestions = [
@@ -61,7 +62,7 @@ const MichelleMeredith = () => {
             "image": "https://www.beyondeatingrecovery.com/michelle-meredith.png",
             "worksFor": {
               "@type": "MedicalBusiness",
-              "name": "Beyond Eating Recovery",
+              "name": NAP_DATA.businessNameFull,
               "url": "https://www.beyondeatingrecovery.com",
               "address": {
                 "@type": "PostalAddress",

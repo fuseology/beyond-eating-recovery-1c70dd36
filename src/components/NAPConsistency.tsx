@@ -9,8 +9,8 @@
  * ==========================================
  * 
  * 1. BUSINESS NAME CONSISTENCY
- *    - Primary Name: "Beyond Eating Recovery"
- *    - Use this exact name everywhere (website, GBP, citations, social)
+ *    - Primary Name: "Beyond Eating Recovery - Eating Disorders Counseling of Portland"
+ *    - Use this exact name in schema and NAP blocks (website, GBP, citations, social)
  *    - Avoid variations like "Beyond Eating" or "BER"
  * 
  * 2. ADDRESS CONSISTENCY
@@ -59,8 +59,9 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 
 // Centralized NAP (Name, Address, Phone) Data
 export const NAP_DATA = {
-  businessName: "Beyond Eating Recovery",
-  businessNameFull: "Beyond Eating Recovery",
+  businessName: "Beyond Eating Recovery - Eating Disorders Counseling of Portland",
+  businessNameFull: "Beyond Eating Recovery - Eating Disorders Counseling of Portland",
+  businessNameShort: "Beyond Eating Recovery",
   phone: "(360) 726-4141",
   phoneInternational: "+1-360-726-4141",
   phoneRaw: "3607264141",
@@ -264,7 +265,7 @@ export const generateLocalBusinessSchema = (location: "portland") => {
   return {
     "@type": "LocalBusiness",
     "@id": `${NAP_DATA.website}/#localbusiness-${location}`,
-    "name": `${NAP_DATA.businessName} - ${loc.city}`,
+    "name": NAP_DATA.businessNameFull,
     "description": `Eating disorder treatment center in ${loc.city}, ${loc.stateFullName} offering compassionate therapy for anorexia, bulimia, binge eating disorder, and body image concerns.`,
     "url": NAP_DATA.website,
     "telephone": NAP_DATA.phoneInternational,

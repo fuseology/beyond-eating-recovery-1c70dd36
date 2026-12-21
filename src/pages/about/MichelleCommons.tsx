@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import NewsletterFooterSection from "@/components/NewsletterFooterSection";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import michelleImage from "@/assets/michelle-commons.webp";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const MichelleCommons = () => {
   return (
@@ -34,7 +35,7 @@ const MichelleCommons = () => {
             "image": "https://www.beyondeatingrecovery.com/assets/michelle-commons.webp",
             "worksFor": {
               "@type": "MedicalBusiness",
-              "name": "Beyond Eating Recovery",
+              "name": NAP_DATA.businessNameFull,
               "url": "https://www.beyondeatingrecovery.com",
               "address": {
                 "@type": "PostalAddress",

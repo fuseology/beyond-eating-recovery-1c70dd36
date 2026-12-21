@@ -22,6 +22,7 @@ import maryCooper from "@/assets/mary-cooper.webp";
 import emeryPederson from "@/assets/emery-pederson.webp";
 import mackenzieStracke from "@/assets/mackenzie-stracke.jpg";
 import ginaParisi from "@/assets/gina-parisi.webp";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const About = () => {
   const structuredData = {
@@ -34,7 +35,7 @@ const About = () => {
     "mainEntity": {
       "@type": "MedicalBusiness",
       "@id": "https://www.beyondeatingrecovery.com/#organization",
-      "name": "Beyond Eating Recovery",
+      "name": NAP_DATA.businessNameFull,
       "description": "Outpatient eating disorder treatment center providing compassionate, evidence-based therapy and nutrition counseling using Health At Every Size (HAES) and Intuitive Eating approaches.",
       "url": "https://www.beyondeatingrecovery.com",
       "telephone": "+1-360-726-4141",

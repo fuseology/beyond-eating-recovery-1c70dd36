@@ -7,6 +7,7 @@ import NewsletterFooterSection from "@/components/NewsletterFooterSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { Button } from "@/components/ui/button";
 import { Check, User, Apple, Users, Heart, Phone, ExternalLink } from "lucide-react";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const Services = () => {
   const structuredData = [
@@ -33,7 +34,7 @@ const Services = () => {
       "category": "Eating Disorder Treatment",
       "provider": {
         "@type": "MedicalBusiness",
-        "name": "Beyond Eating Recovery",
+        "name": NAP_DATA.businessNameFull,
         "telephone": "+1-360-726-4141",
         "address": {
           "@type": "PostalAddress",
@@ -72,7 +73,7 @@ const Services = () => {
       "category": "Eating Disorder Treatment",
       "provider": {
         "@type": "MedicalBusiness",
-        "name": "Beyond Eating Recovery",
+        "name": NAP_DATA.businessNameFull,
         "telephone": "+1-360-726-4141",
         "address": {
           "@type": "PostalAddress",
@@ -98,7 +99,7 @@ const Services = () => {
       "category": "Eating Disorder Treatment",
       "provider": {
         "@type": "MedicalBusiness",
-        "name": "Beyond Eating Recovery",
+        "name": NAP_DATA.businessNameFull,
         "telephone": "+1-360-726-4141"
       },
       "areaServed": [
@@ -116,7 +117,7 @@ const Services = () => {
       "category": "Eating Disorder Treatment",
       "provider": {
         "@type": "MedicalBusiness",
-        "name": "Beyond Eating Recovery",
+        "name": NAP_DATA.businessNameFull,
         "telephone": "+1-360-726-4141"
       },
       "areaServed": [
@@ -139,7 +140,7 @@ const Services = () => {
       "category": "Eating Disorder Treatment",
       "provider": {
         "@type": "MedicalBusiness",
-        "name": "Beyond Eating Recovery",
+        "name": NAP_DATA.businessNameFull,
         "telephone": "+1-503-868-9434"
       },
       "areaServed": [

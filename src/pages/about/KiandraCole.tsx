@@ -11,6 +11,7 @@ import baileyImage from "@/assets/bailey-benn-new.webp";
 import kiandraImage from "@/assets/kiandra-cole.webp";
 import rachelImage from "@/assets/rachel-bennett.webp";
 import { Helmet } from "react-helmet";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const KiandraCole = () => {
   return (
@@ -40,7 +41,7 @@ const KiandraCole = () => {
             "image": "https://www.beyondeatingrecovery.com/kiandra-cole.webp",
             "worksFor": {
               "@type": "MedicalBusiness",
-              "name": "Beyond Eating Recovery",
+              "name": NAP_DATA.businessNameFull,
               "url": "https://www.beyondeatingrecovery.com",
               "address": {
                 "@type": "PostalAddress",

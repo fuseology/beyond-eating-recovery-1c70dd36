@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Headphones, Clock, Heart } from "lucide-react";
 import { Link } from "react-router-dom";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL;
 const audioUrl = `${SUPABASE_URL}/storage/v1/object/public/audio/Move%20Toward%20Your%20Feelings.mp3`;
@@ -34,7 +35,7 @@ const MoveTowardYourEmotions = () => {
             "encodingFormat": "audio/mpeg",
             "provider": {
               "@type": "Organization",
-              "name": "Beyond Eating Recovery",
+              "name": NAP_DATA.businessNameFull,
               "url": "https://www.beyondeatingrecovery.com"
             }
           })}

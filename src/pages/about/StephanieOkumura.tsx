@@ -6,6 +6,7 @@ import NewsletterFooterSection from "@/components/NewsletterFooterSection";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import stephanieImage from "@/assets/stephanie-okumura.webp";
 import { Helmet } from "react-helmet";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const StephanieOkumura = () => {
   return (
@@ -35,7 +36,7 @@ const StephanieOkumura = () => {
             "image": "https://www.beyondeatingrecovery.com/stephanie-okumura.webp",
             "worksFor": {
               "@type": "MedicalBusiness",
-              "name": "Beyond Eating Recovery",
+              "name": NAP_DATA.businessNameFull,
               "url": "https://www.beyondeatingrecovery.com",
               "address": {
                 "@type": "PostalAddress",

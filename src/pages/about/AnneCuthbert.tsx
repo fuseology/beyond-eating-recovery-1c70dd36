@@ -8,6 +8,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import anneCuthbertPhoto from "@/assets/anne-cuthbert.jpg";
 import { Helmet } from "react-helmet";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const AnneCuthbert = () => {
   return (
@@ -37,7 +38,7 @@ const AnneCuthbert = () => {
             "image": "https://www.beyondeatingrecovery.com/assets/anne-cuthbert.jpg",
             "worksFor": {
               "@type": "MedicalBusiness",
-              "name": "Beyond Eating Recovery",
+              "name": NAP_DATA.businessNameFull,
               "url": "https://www.beyondeatingrecovery.com",
               "address": {
                 "@type": "PostalAddress",

@@ -11,7 +11,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Column 1: Logo and Tagline */}
           <div>
-            <h3 className="text-2xl font-bold mb-3">{NAP_DATA.businessName}</h3>
+            <h3 className="text-2xl font-bold mb-3">{NAP_DATA.businessNameShort}</h3>
             <p className="text-white/80 text-sm mb-4">
               Compassionate support for eating disorder recovery in Portland & Vancouver
             </p>
@@ -64,6 +64,7 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-3 text-lg">Contact Us</h4>
             <div className="space-y-2 text-sm text-white/80">
+              <p className="font-semibold text-white mb-3">{NAP_DATA.businessNameFull}</p>
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
                 <address className="not-italic">

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Calendar, MapPin, DollarSign, Users } from "lucide-react";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const PAGE_URL = "https://www.beyondeatingrecovery.com/peer-consultation-hour";
 const TITLE = "Peer Consultation Hour for Therapists | Beyond Eating Recovery";
@@ -24,7 +25,7 @@ const eventSchema = {
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
   location: { "@type": "VirtualLocation", url: PAGE_URL },
-  organizer: { "@type": "Organization", name: "Beyond Eating Recovery", url: "https://www.beyondeatingrecovery.com" },
+  organizer: { "@type": "Organization", name: NAP_DATA.businessNameFull, url: "https://www.beyondeatingrecovery.com" },
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock", url: PAGE_URL },
   description: INTRO,
 };

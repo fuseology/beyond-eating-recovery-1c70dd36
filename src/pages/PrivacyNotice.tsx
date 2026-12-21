@@ -7,6 +7,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import Footer from "@/components/Footer";
 import NewsletterFooterSection from "@/components/NewsletterFooterSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { NAP_DATA } from "@/components/NAPConsistency";
 
 const PrivacyNotice = () => {
   const structuredData = {
@@ -15,7 +16,7 @@ const PrivacyNotice = () => {
       {
         "@type": "MedicalOrganization",
          "@id": "https://www.beyondeatingrecovery.com/#organization",
-         "name": "Beyond Eating Recovery",
+         "name": NAP_DATA.businessNameFull,
          "url": "https://www.beyondeatingrecovery.com",
          "logo": "https://www.beyondeatingrecovery.com/logo.png",
         "description": "Compassionate eating disorder treatment in Portland, OR & Vancouver, WA",
@@ -57,7 +58,7 @@ const PrivacyNotice = () => {
         "@type": "WebSite",
          "@id": "https://www.beyondeatingrecovery.com/#website",
          "url": "https://www.beyondeatingrecovery.com",
-         "name": "Beyond Eating Recovery",
+         "name": NAP_DATA.businessNameFull,
          "publisher": { "@id": "https://www.beyondeatingrecovery.com/#organization" }
        }
     ]
