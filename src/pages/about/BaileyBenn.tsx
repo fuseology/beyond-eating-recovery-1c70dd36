@@ -16,16 +16,16 @@ const BaileyBenn = () => {
     <div className="min-h-screen flex flex-col">
       <Helmet>
         <title>Bailey Benn, MA, LPC, LMHC - Licensed Therapist | Beyond Eating Recovery</title>
-        <meta name="description" content="Meet Bailey Benn, MA, LPC, LMHC, a licensed therapist specializing in eating disorders, body image, and intuitive eating. Compassionate, HAES-informed care in Portland, OR." />
+        <meta name="description" content="Meet Bailey Benn, MA, LPC, LMHC, a licensed therapist specializing in eating disorders, body image, and intuitive eating. Compassionate, HAES-informed care in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/bailey-benn" />
         <meta property="og:title" content="Bailey Benn, MA, LPC, LMHC - Licensed Therapist | Beyond Eating Recovery" />
-        <meta property="og:description" content="Meet Bailey Benn, MA, LPC, LMHC, a licensed therapist specializing in eating disorders, body image, and intuitive eating. Compassionate, HAES-informed care in Portland, OR." />
+        <meta property="og:description" content="Meet Bailey Benn, MA, LPC, LMHC, a licensed therapist specializing in eating disorders, body image, and intuitive eating. Compassionate, HAES-informed care in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/bailey-benn" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/assets/bailey-benn-new.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Bailey Benn, MA, LPC, LMHC - Licensed Therapist | Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Meet Bailey Benn, MA, LPC, LMHC, a licensed therapist specializing in eating disorders, body image, and intuitive eating. Compassionate, HAES-informed care in Portland, OR." />
+        <meta name="twitter:description" content="Meet Bailey Benn, MA, LPC, LMHC, a licensed therapist specializing in eating disorders, body image, and intuitive eating. Compassionate, HAES-informed care in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/assets/bailey-benn-new.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -65,6 +65,7 @@ const BaileyBenn = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -128,7 +129,7 @@ const BaileyBenn = () => {
                 <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 md:left-4 md:translate-x-0 flex flex-col gap-2">
                   <span className="bg-[#f49a39] text-white px-4 py-2 rounded-full text-sm font-semibold flex items-center gap-2 justify-center">
                     <MapPin className="w-4 h-4" />
-                    Portland, OR
+                    Portland, OR (in person) and Vancouver, WA (telehealth)
                   </span>
                 </div>
               </div>
@@ -501,6 +502,10 @@ const BaileyBenn = () => {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Telehealth/virtual sessions for Vancouver, WA</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
                     <span>Licensed in Oregon and Washington</span>
                   </li>
                 </ul>
@@ -624,7 +629,7 @@ const BaileyBenn = () => {
 
           <div className="text-center space-y-2">
             <p className="text-[#333333]/70">
-              Bailey sees clients in Portland, OR
+              Bailey sees clients in Portland, OR (in person) and Vancouver, WA (telehealth)
             </p>
             <p className="text-[#333333]/70 text-sm">
               Part of Beyond Eating Recovery

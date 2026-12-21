@@ -14,16 +14,16 @@ const AnneCuthbert = () => {
     <div className="min-h-screen flex flex-col">
       <Helmet>
         <title>Anne Cuthbert, MA, LPC, LMHC | Owner & Therapist at Beyond Eating Recovery</title>
-        <meta name="description" content="Anne Cuthbert is the owner and licensed therapist at Beyond Eating Recovery, specializing in eating disorders and negative body image with over 23 years of experience in Portland." />
+        <meta name="description" content="Anne Cuthbert is the owner and licensed therapist at Beyond Eating Recovery, specializing in eating disorders and negative body image with over 23 years of experience in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/anne-cuthbert" />
         <meta property="og:title" content="Anne Cuthbert, MA, LPC, LMHC | Owner & Therapist at Beyond Eating Recovery" />
-        <meta property="og:description" content="Owner and licensed therapist specializing in eating disorders and negative body image with over 23 years of experience in Portland." />
+        <meta property="og:description" content="Owner and licensed therapist specializing in eating disorders and negative body image with over 23 years of experience in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/anne-cuthbert" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/assets/anne-cuthbert.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Anne Cuthbert, MA, LPC, LMHC | Owner & Therapist at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Owner and licensed therapist specializing in eating disorders and negative body image with over 23 years of experience in Portland." />
+        <meta name="twitter:description" content="Owner and licensed therapist specializing in eating disorders and negative body image with over 23 years of experience in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/assets/anne-cuthbert.jpg" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -63,6 +63,7 @@ const AnneCuthbert = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -127,7 +128,7 @@ const AnneCuthbert = () => {
                 <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 md:left-4 md:translate-x-0 flex gap-2 flex-wrap justify-center">
                   <span className="bg-[#f49a39] text-white px-4 py-2 rounded-full text-sm font-semibold flex items-center gap-2">
                     <MapPin className="w-4 h-4" />
-                    Portland, OR
+                    Portland, OR (in person) and Vancouver, WA (telehealth)
                   </span>
                 </div>
               </div>
@@ -481,13 +482,14 @@ const AnneCuthbert = () => {
         <div className="container mx-auto px-4 max-w-5xl">
           <h2 className="text-3xl md:text-4xl font-bold text-[#1a428a] text-center mb-4">Ready to Begin Your Journey?</h2>
           <p className="text-xl text-center text-[#333333] mb-12">
-            Anne Cuthbert is accepting new clients in Portland, OR
+            Anne Cuthbert is accepting new clients in Portland, OR and Vancouver, WA (via telehealth)
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
             <div className="space-y-3">
               {[
                 "In-person sessions available in Portland",
+                "Virtual/telehealth for Vancouver, WA",
                 "Insurance accepted",
                 "Free initial consultation"
               ].map((item, index) => (

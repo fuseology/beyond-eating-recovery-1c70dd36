@@ -30,7 +30,7 @@ const About = () => {
     "@id": "https://www.beyondeatingrecovery.com/about#webpage",
     "url": "https://www.beyondeatingrecovery.com/about",
     "name": "About Our Team | Beyond Eating Recovery",
-    "description": "Meet our compassionate team of eating disorder specialists in Portland, OR. Licensed therapists and dietitians using HAES, intuitive eating, and trauma-informed approaches.",
+    "description": "Meet our compassionate team of eating disorder specialists in Portland, OR in person and Vancouver, WA by telehealth. Licensed therapists and dietitians using HAES, intuitive eating, and trauma-informed approaches.",
     "mainEntity": {
       "@type": "MedicalBusiness",
       "@id": "https://www.beyondeatingrecovery.com/#organization",
@@ -58,6 +58,11 @@ const About = () => {
           "@type": "City",
           "name": "Portland",
           "containedInPlace": { "@type": "State", "name": "Oregon" }
+        },
+        {
+          "@type": "City",
+          "name": "Vancouver",
+          "containedInPlace": { "@type": "State", "name": "Washington" }
         },
         { "@type": "State", "name": "Oregon" },
         { "@type": "State", "name": "Washington" }
@@ -213,7 +218,7 @@ const About = () => {
       title: "Marketing Administrator",
       image: maryCooper,
       link: "/about/mary-cooper",
-      bio: "Mary works behind the scenes connecting people with eating disorder treatment through thoughtful, ethical marketing and community outreach. She ensures accurate information reaches those seeking compassionate, evidence-based care in Portland."
+      bio: "Mary works behind the scenes connecting people with eating disorder treatment through thoughtful, ethical marketing and community outreach. She ensures accurate information reaches those seeking compassionate, evidence-based care in Portland, with telehealth for Vancouver, WA."
     },
     {
       name: "Emery Pederson",
@@ -235,12 +240,12 @@ const About = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>About Our Team | Eating Disorder Specialists in Portland, OR</title>
+        <title>About Our Team | Eating Disorder Specialists in Portland, OR & Vancouver, WA (Telehealth)</title>
         <meta 
           name="description" 
-          content="Meet our compassionate eating disorder treatment team in Portland, OR. Licensed therapists and dietitians using HAES, intuitive eating, and trauma-informed care."
+          content="Meet our compassionate eating disorder treatment team in Portland, OR in person and Vancouver, WA by telehealth. Licensed therapists and dietitians using HAES, intuitive eating, and trauma-informed care."
         />
-        <meta name="keywords" content="eating disorder therapist Portland, HAES therapist, intuitive eating counselor, trauma-informed eating disorder treatment" />
+        <meta name="keywords" content="eating disorder therapist Portland, eating disorder specialist Vancouver WA, HAES therapist, intuitive eating counselor, trauma-informed eating disorder treatment" />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about" />
         <script type="application/ld+json">
           {JSON.stringify(structuredData)}

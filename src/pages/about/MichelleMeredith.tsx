@@ -39,16 +39,16 @@ const MichelleMeredith = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Michelle Meredith | Billing Support at Beyond Eating Recovery</title>
-        <meta name="description" content="Michelle Meredith is a Certified Professional Medical Coder providing billing support and insurance assistance at Beyond Eating Recovery in Portland." />
+        <meta name="description" content="Michelle Meredith is a Certified Professional Medical Coder providing billing support and insurance assistance at Beyond Eating Recovery in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/michelle-meredith" />
         <meta property="og:title" content="Michelle Meredith | Billing Support at Beyond Eating Recovery" />
-        <meta property="og:description" content="Certified Professional Medical Coder providing billing support and insurance assistance at Beyond Eating Recovery in Portland." />
+        <meta property="og:description" content="Certified Professional Medical Coder providing billing support and insurance assistance at Beyond Eating Recovery in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/michelle-meredith" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/michelle-meredith.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Michelle Meredith | Billing Support at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Certified Professional Medical Coder providing billing support and insurance assistance at Beyond Eating Recovery in Portland." />
+        <meta name="twitter:description" content="Certified Professional Medical Coder providing billing support and insurance assistance at Beyond Eating Recovery in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/michelle-meredith.png" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -75,6 +75,7 @@ const MichelleMeredith = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -361,7 +362,7 @@ const MichelleMeredith = () => {
               <Phone className="inline-block mr-2 h-6 w-6" />
               (360) 726-4141
             </p>
-            <p className="text-lg">Portland, OR</p>
+            <p className="text-lg">Portland, OR (in person) and Vancouver, WA (telehealth)</p>
             <p className="text-base text-white/90">Billing support available Monday-Friday</p>
           </div>
           

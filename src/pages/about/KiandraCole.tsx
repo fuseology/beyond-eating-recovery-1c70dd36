@@ -17,16 +17,16 @@ const KiandraCole = () => {
     <div className="min-h-screen">
       <Helmet>
         <title>Kiandra Cole, MA | Professional Counselor Associate at Beyond Eating Recovery</title>
-        <meta name="description" content="Kiandra Cole is a Professional Counselor Associate specializing in eating disorders, LGBTQIA+ affirming care, and social justice advocacy in Portland." />
+        <meta name="description" content="Kiandra Cole is a Professional Counselor Associate specializing in eating disorders, LGBTQIA+ affirming care, and social justice advocacy in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/kiandra-cole" />
         <meta property="og:title" content="Kiandra Cole, MA | Professional Counselor Associate at Beyond Eating Recovery" />
-        <meta property="og:description" content="Professional Counselor Associate specializing in eating disorders, LGBTQIA+ affirming care, and social justice advocacy in Portland." />
+        <meta property="og:description" content="Professional Counselor Associate specializing in eating disorders, LGBTQIA+ affirming care, and social justice advocacy in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/kiandra-cole" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/kiandra-cole.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Kiandra Cole, MA | Professional Counselor Associate at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Professional Counselor Associate specializing in eating disorders, LGBTQIA+ affirming care, and social justice advocacy in Portland." />
+        <meta name="twitter:description" content="Professional Counselor Associate specializing in eating disorders, LGBTQIA+ affirming care, and social justice advocacy in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/kiandra-cole.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -66,6 +66,7 @@ const KiandraCole = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -711,6 +712,10 @@ const KiandraCole = () => {
                 <p className="font-semibold text-[#333333] mb-2">Portland, Oregon Office</p>
                 <p className="text-sm text-[#666666]">(Full address provided upon scheduling)</p>
               </div>
+              <div className="mb-6">
+                <p className="font-semibold text-[#333333] mb-2">Vancouver, WA (Telehealth)</p>
+                <p className="text-sm text-[#666666]">Serving Vancouver, WA clients via telehealth</p>
+              </div>
               
               <div className="bg-[#fff5eb] p-4 rounded-lg mb-6">
                 <p className="text-sm font-semibold text-[#1a428a] mb-2">Land Acknowledgment:</p>
@@ -729,7 +734,7 @@ const KiandraCole = () => {
               <p className="text-[#333333] mb-3">Secure video sessions available for:</p>
               <ul className="text-[#333333] space-y-1 mb-4">
                 <li>• Oregon residents</li>
-                <li>• Washington residents</li>
+                <li>• Washington residents (including Vancouver, WA)</li>
               </ul>
               <p className="text-sm text-[#666666] mb-6">
                 Telehealth provides accessibility and comfort while maintaining the same quality of care. Many clients prefer the privacy and convenience of virtual sessions.
@@ -813,7 +818,7 @@ const KiandraCole = () => {
               </a>
               <span className="mx-2">|</span>
               <MapPin className="w-4 h-4" />
-              Portland, OR
+              Portland, OR (in person) and Vancouver, WA (telehealth)
               <span className="mx-2">|</span>
               Telehealth: OR & WA
             </p>

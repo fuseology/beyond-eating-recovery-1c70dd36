@@ -12,16 +12,16 @@ const StephanieOkumura = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Stephanie Okumura, MS, RDN | Registered Dietitian at Beyond Eating Recovery</title>
-        <meta name="description" content="Stephanie Okumura is a Registered Dietitian specializing in eating disorder nutrition therapy, HAES, and culturally competent care in Portland." />
+        <meta name="description" content="Stephanie Okumura is a Registered Dietitian specializing in eating disorder nutrition therapy, HAES, and culturally competent care in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/stephanie-okumura" />
         <meta property="og:title" content="Stephanie Okumura, MS, RDN | Registered Dietitian at Beyond Eating Recovery" />
-        <meta property="og:description" content="Registered Dietitian specializing in eating disorder nutrition therapy, HAES, and culturally competent care in Portland." />
+        <meta property="og:description" content="Registered Dietitian specializing in eating disorder nutrition therapy, HAES, and culturally competent care in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/stephanie-okumura" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/stephanie-okumura.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Stephanie Okumura, MS, RDN | Registered Dietitian at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Registered Dietitian specializing in eating disorder nutrition therapy, HAES, and culturally competent care in Portland." />
+        <meta name="twitter:description" content="Registered Dietitian specializing in eating disorder nutrition therapy, HAES, and culturally competent care in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/stephanie-okumura.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -61,6 +61,7 @@ const StephanieOkumura = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -510,7 +511,7 @@ const StephanieOkumura = () => {
           </h2>
           
           <p className="text-lg md:text-xl mb-10 max-w-3xl mx-auto leading-relaxed">
-            I'm currently accepting new clients for nutrition counseling in Portland and via telehealth throughout Oregon and Washington. Whether you're in eating disorder recovery, seeking intuitive eating support, or wanting culturally responsive nutrition care, I'm here to support you with respect and compassion.
+            I'm currently accepting new clients for nutrition counseling in Portland, OR in person and Vancouver, WA by telehealth, and via telehealth throughout Oregon and Washington. Whether you're in eating disorder recovery, seeking intuitive eating support, or wanting culturally responsive nutrition care, I'm here to support you with respect and compassion.
           </p>
           
           <div className="flex flex-wrap justify-center gap-4 mb-6">
@@ -524,7 +525,7 @@ const StephanieOkumura = () => {
           </div>
           
           <p className="text-white/90">
-            Portland, OR | Telehealth: OR & WA
+            Portland, OR (in person) and Vancouver, WA (telehealth) | Telehealth: OR & WA
           </p>
         </div>
       </section>

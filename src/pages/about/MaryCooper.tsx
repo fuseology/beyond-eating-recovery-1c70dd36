@@ -12,16 +12,16 @@ const MaryCooper = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Mary Cooper | Marketing Administrator at Beyond Eating Recovery</title>
-        <meta name="description" content="Mary Cooper is the Marketing Administrator at Beyond Eating Recovery, connecting people with eating disorder treatment and support in Portland." />
+        <meta name="description" content="Mary Cooper is the Marketing Administrator at Beyond Eating Recovery, connecting people with eating disorder treatment and support in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/mary-cooper" />
         <meta property="og:title" content="Mary Cooper | Marketing Administrator at Beyond Eating Recovery" />
-        <meta property="og:description" content="Marketing Administrator connecting people with eating disorder treatment and support in Portland." />
+        <meta property="og:description" content="Marketing Administrator connecting people with eating disorder treatment and support in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/mary-cooper" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/mary-cooper.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Mary Cooper | Marketing Administrator at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Marketing Administrator connecting people with eating disorder treatment and support in Portland." />
+        <meta name="twitter:description" content="Marketing Administrator connecting people with eating disorder treatment and support in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/mary-cooper.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -48,6 +48,7 @@ const MaryCooper = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -92,7 +93,7 @@ const MaryCooper = () => {
                 </p>
                 
                 <p className="text-lg text-foreground leading-relaxed">
-                  I work behind the scenes to help connect people with the eating disorder treatment and support they need. Through thoughtful marketing and community outreach, I ensure our practice reaches those who are seeking compassionate, evidence-based care in the Portland area.
+                  I work behind the scenes to help connect people with the eating disorder treatment and support they need. Through thoughtful marketing and community outreach, I ensure our practice reaches those who are seeking compassionate, evidence-based care in Portland, with telehealth for Vancouver, WA.
                 </p>
                 
                 <div className="pt-4 space-y-4">
@@ -149,7 +150,7 @@ const MaryCooper = () => {
                 </div>
                 
                 <p className="pt-4">
-                  My work ensures that when someone is searching for eating disorder support in Portland, they can find us—and find hope.
+                  My work ensures that when someone is searching for eating disorder support in Portland, or telehealth support in Vancouver, WA, they can find us—and find hope.
                 </p>
               </div>
             </div>
@@ -314,7 +315,7 @@ const MaryCooper = () => {
           
           <div className="max-w-3xl mx-auto space-y-6 text-foreground text-lg leading-relaxed">
             <p>
-              Beyond digital marketing, I work to build connections within the Portland community:
+              Beyond digital marketing, I work to build connections in Portland, with telehealth for Vancouver, WA:
             </p>
             
             <div className="space-y-4">
@@ -368,7 +369,7 @@ const MaryCooper = () => {
               <Phone className="inline-block mr-2 h-6 w-6" />
               (360) 726-4141
             </p>
-            <p className="text-lg">Portland, OR</p>
+            <p className="text-lg">Portland, OR (in person) and Vancouver, WA (telehealth)</p>
             <p className="text-base text-white/90">Website | Social Media | Blog</p>
           </div>
           

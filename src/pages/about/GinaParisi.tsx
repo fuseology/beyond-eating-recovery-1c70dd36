@@ -14,16 +14,16 @@ const GinaParisi = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Gina Parisi | Counseling Student Intern at Beyond Eating Recovery</title>
-        <meta name="description" content="Gina Parisi is a graduate student intern at Beyond Eating Recovery, offering somatic, mindfulness-based, HAES-aligned therapy for eating disorder recovery in Portland." />
+        <meta name="description" content="Gina Parisi is a graduate student intern at Beyond Eating Recovery, offering somatic, mindfulness-based, HAES-aligned therapy for eating disorder recovery in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/gina-parisi" />
         <meta property="og:title" content="Gina Parisi | Counseling Student Intern at Beyond Eating Recovery" />
-        <meta property="og:description" content="Graduate student intern offering somatic, mindfulness-based, HAES-aligned therapy for eating disorder recovery in Portland." />
+        <meta property="og:description" content="Graduate student intern offering somatic, mindfulness-based, HAES-aligned therapy for eating disorder recovery in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/gina-parisi" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/gina-parisi.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Gina Parisi | Counseling Student Intern at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Graduate student intern offering somatic, mindfulness-based, HAES-aligned therapy for eating disorder recovery in Portland." />
+        <meta name="twitter:description" content="Graduate student intern offering somatic, mindfulness-based, HAES-aligned therapy for eating disorder recovery in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/gina-parisi.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -62,6 +62,7 @@ const GinaParisi = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -121,7 +122,7 @@ const GinaParisi = () => {
                     (360) 726-4141
                   </p>
                   <p className="text-muted-foreground">
-                    Monday-Friday, 9am-6pm | Portland, OR
+                    Monday-Friday, 9am-6pm | Portland, OR (in person) and Vancouver, WA (telehealth)
                   </p>
                 </div>
               </div>
@@ -276,7 +277,7 @@ const GinaParisi = () => {
               <div className="space-y-2 text-foreground text-lg">
                 <p><strong>Phone:</strong> (360) 726-4141</p>
                 <p><strong>Office Hours:</strong> Monday-Friday, 9am-6pm</p>
-                <p><strong>Location:</strong> Serving Portland, OR</p>
+                <p><strong>Location:</strong> Serving Portland, OR (in person) and Vancouver, WA (telehealth)</p>
                 <p><strong>Telehealth:</strong> Available throughout Oregon and Washington</p>
               </div>
             </div>

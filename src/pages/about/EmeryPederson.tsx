@@ -14,16 +14,16 @@ const EmeryPederson = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Emery Pederson | Admin Support at Beyond Eating Recovery</title>
-        <meta name="description" content="Emery Pederson provides welcoming admin support at Beyond Eating Recovery, creating inclusive environments for eating disorder treatment in Portland." />
+        <meta name="description" content="Emery Pederson provides welcoming admin support at Beyond Eating Recovery, creating inclusive environments for eating disorder treatment in Portland, OR in person and Vancouver, WA by telehealth." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/emery-pederson" />
         <meta property="og:title" content="Emery Pederson | Admin Support at Beyond Eating Recovery" />
-        <meta property="og:description" content="Providing welcoming admin support and creating inclusive environments for eating disorder treatment in Portland." />
+        <meta property="og:description" content="Providing welcoming admin support and creating inclusive environments for eating disorder treatment in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/emery-pederson" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/emery-pederson.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Emery Pederson | Admin Support at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Providing welcoming admin support and creating inclusive environments for eating disorder treatment in Portland." />
+        <meta name="twitter:description" content="Providing welcoming admin support and creating inclusive environments for eating disorder treatment in Portland, OR in person and Vancouver, WA by telehealth." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/emery-pederson.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -50,6 +50,7 @@ const EmeryPederson = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
+              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -114,7 +115,7 @@ const EmeryPederson = () => {
                     (360) 726-4141
                   </p>
                   <p className="text-muted-foreground">
-                    Monday-Friday, 9am-6pm | Portland, OR
+                    Monday-Friday, 9am-6pm | Portland, OR (in person) and Vancouver, WA (telehealth)
                   </p>
                 </div>
               </div>
@@ -342,7 +343,7 @@ const EmeryPederson = () => {
               <div className="space-y-2 text-foreground text-lg">
                 <p><strong>Phone:</strong> (360) 726-4141</p>
                 <p><strong>Office Hours:</strong> Monday-Friday, 9am-6pm</p>
-                <p><strong>Location:</strong> Serving Portland, OR</p>
+                <p><strong>Location:</strong> Serving Portland, OR (in person) and Vancouver, WA (telehealth)</p>
                 <p><strong>Telehealth:</strong> Available throughout Oregon and Washington</p>
               </div>
             </div>
