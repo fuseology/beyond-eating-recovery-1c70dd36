@@ -30,6 +30,7 @@ const routeLabels: Record<string, string> = {
   '/about/annie-calhoun-randall': 'Annie Calhoun Randall',
   
   '/about/sara-kranich': 'Sara Kranich',
+  '/about/krystal-mccleery': 'Krystal McCleery',
   '/about/stephanie-okumura': 'Stephanie Okumura',
   '/about/michelle-commons': 'Michelle Commons',
   '/about/michelle-meredith': 'Michelle Meredith',

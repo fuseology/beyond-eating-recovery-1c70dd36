@@ -2,6 +2,7 @@
 // Used by both React Router and sitemap generation
 
 import { answers } from '../data/answers';
+import krystalImage from '../assets/krystal-mccleery.webp.asset.json';
 
 export interface ImageInfo {
   src: string;
@@ -22,6 +23,7 @@ export const SITE_URL = 'https://www.beyondeatingrecovery.com';
 
 // Image data for sitemap
 const teamImages: Record<string, ImageInfo> = {
+  'krystal-mccleery': { src: krystalImage.url, title: 'Krystal McCleery - Marriage and Family Therapy Intern' },
   'anne-cuthbert': { src: '/src/assets/anne-cuthbert.jpg', title: 'Anne Cuthbert, MA, LPC, LMHC - Founder & Clinical Director', caption: 'Eating disorder therapist and founder of Beyond Eating Recovery' },
   'bailey-benn': { src: '/src/assets/bailey-benn-new.webp', title: 'Bailey Benn, MA, LPC, LMHC - Licensed Professional Counselor', caption: 'LGBTQIA+ affirming eating disorder therapist' },
   'kiandra-cole': { src: '/src/assets/kiandra-cole.webp', title: 'Kiandra Cole, MA - Professional Counselor Associate', caption: 'Eating disorder and body image therapist' },
@@ -91,6 +93,8 @@ export const routes: RouteConfig[] = [
   { path: '/about/mackenzie-stracke', sourceFile: 'src/pages/about/MackenzieStracke.tsx', priority: 0.7, changefreq: 'monthly', images: [teamImages['mackenzie-stracke']] },
   { path: '/about/gina-parisi', sourceFile: 'src/pages/about/GinaParisi.tsx', priority: 0.7, changefreq: 'monthly', images: [teamImages['gina-parisi']] },
   
+  { path: '/about/krystal-mccleery', sourceFile: 'src/pages/about/KrystalMcCleery.tsx', priority: 0.7, changefreq: 'monthly', lastmod: '2026-12-21', images: [teamImages['krystal-mccleery']] },
+
   // Conditions Pages
   { path: '/conditions/anorexia-nervosa', sourceFile: 'src/pages/conditions/AnorexiaNervosa.tsx', priority: 0.8, changefreq: 'monthly' },
   { path: '/conditions/bulimia-nervosa', sourceFile: 'src/pages/conditions/BulimiaNervosa.tsx', priority: 0.8, changefreq: 'monthly' },

@@ -25,6 +25,7 @@ import RachelBennett from "./pages/about/RachelBennett";
 import AnnieCalhounRandall from "./pages/about/AnnieCalhounRandall";
 
 import SaraKranich from "./pages/about/SaraKranich";
+import KrystalMcCleery from "./pages/about/KrystalMcCleery";
 import StephanieOkumura from "./pages/about/StephanieOkumura";
 import MichelleCommons from "./pages/about/MichelleCommons";
 import MichelleMeredith from "./pages/about/MichelleMeredith";
@@ -75,6 +76,7 @@ export const AppRoutes = () => (
           <Route path="/about/annie-calhoun-randall" element={<AnnieCalhounRandall />} />
           
           <Route path="/about/sara-kranich" element={<SaraKranich />} />
+          <Route path="/about/krystal-mccleery" element={<KrystalMcCleery />} />
           <Route path="/about/stephanie-okumura" element={<StephanieOkumura />} />
           <Route path="/about/michelle-commons" element={<MichelleCommons />} />
           <Route path="/about/michelle-meredith" element={<MichelleMeredith />} />

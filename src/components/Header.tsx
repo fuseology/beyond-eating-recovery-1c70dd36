@@ -32,6 +32,7 @@ const Header = () => {
     { title: "Emery Pederson", href: "/about/emery-pederson" },
     { title: "Mackenzie Stracke, Counseling Student Intern", href: "/about/mackenzie-stracke" },
     { title: "Gina Parisi, Counseling Student Intern", href: "/about/gina-parisi" },
+    { title: "Krystal McCleery", href: "/about/krystal-mccleery" },
   ];
 
   const serviceLinks = [
@@ -330,6 +331,9 @@ const Header = () => {
                     </Link>
                     <Link to="/about" onClick={() => setIsOpen(false)} className="block text-sm text-foreground/80 hover:text-accent">
                       → Our Approach
+                    </Link>
+                    <Link to="/about/krystal-mccleery" onClick={() => setIsOpen(false)} className="block text-sm text-foreground/80 hover:text-accent">
+                      → Krystal McCleery
                     </Link>
                   </div>
                 </div>

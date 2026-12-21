@@ -94,6 +94,10 @@
         <image:title>Mackenzie Stracke - Counseling Student Intern</image:title>
         <image:caption>Graduate counseling intern at Beyond Eating Recovery</image:caption>
       </image:image>
+      <image:image>
+        <image:loc>https://www.beyondeatingrecovery.com/__l5e/assets-v1/cba49870-0ffc-43a1-93b2-380fc3fa60b8/krystal-mccleery.webp</image:loc>
+        <image:title>Krystal McCleery - Marriage and Family Therapy Intern</image:title>
+      </image:image>
   </url>
   <url>
     <loc>https://www.beyondeatingrecovery.com/services</loc>
@@ -763,5 +767,18 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.beyondeatingrecovery.com/answers/eating-disorder-help-for-teens-portland" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.beyondeatingrecovery.com/answers/eating-disorder-help-for-teens-portland" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.beyondeatingrecovery.com/answers/eating-disorder-help-for-teens-portland" />
+  </url>
+  <url>
+    <loc>https://www.beyondeatingrecovery.com/about/krystal-mccleery</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.beyondeatingrecovery.com/about/krystal-mccleery" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.beyondeatingrecovery.com/about/krystal-mccleery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.beyondeatingrecovery.com/about/krystal-mccleery" />
+      <image:image>
+        <image:loc>https://www.beyondeatingrecovery.com/__l5e/assets-v1/cba49870-0ffc-43a1-93b2-380fc3fa60b8/krystal-mccleery.webp</image:loc>
+        <image:title>Krystal McCleery - Marriage and Family Therapy Intern</image:title>
+      </image:image>
   </url>
 </urlset>

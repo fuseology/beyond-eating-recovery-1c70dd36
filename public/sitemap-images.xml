@@ -45,6 +45,10 @@
       <image:title>Anne Cuthbert, MA, LPC, LMHC - Founder &amp; Clinical Director</image:title>
       <image:caption>Eating disorder therapist and founder of Beyond Eating Recovery</image:caption>
     </image:image>
+      <image:image>
+        <image:loc>https://www.beyondeatingrecovery.com/__l5e/assets-v1/cba49870-0ffc-43a1-93b2-380fc3fa60b8/krystal-mccleery.webp</image:loc>
+        <image:title>Krystal McCleery - Marriage and Family Therapy Intern</image:title>
+      </image:image>
   </url>
   <url>
     <loc>https://www.beyondeatingrecovery.com/about</loc>
@@ -270,5 +274,13 @@
       <image:title>Mackenzie Stracke - Counseling Student Intern</image:title>
       <image:caption>Graduate counseling intern at Beyond Eating Recovery</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.beyondeatingrecovery.com/about/krystal-mccleery</loc>
+    <lastmod>2026-12-21</lastmod>
+      <image:image>
+        <image:loc>https://www.beyondeatingrecovery.com/__l5e/assets-v1/cba49870-0ffc-43a1-93b2-380fc3fa60b8/krystal-mccleery.webp</image:loc>
+        <image:title>Krystal McCleery - Marriage and Family Therapy Intern</image:title>
+      </image:image>
   </url>
 </urlset>

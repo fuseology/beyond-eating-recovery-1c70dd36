@@ -22,6 +22,7 @@ import maryCooper from "@/assets/mary-cooper.webp";
 import emeryPederson from "@/assets/emery-pederson.webp";
 import mackenzieStracke from "@/assets/mackenzie-stracke.jpg";
 import ginaParisi from "@/assets/gina-parisi.webp";
+import krystalMcCleery from "@/assets/krystal-mccleery.webp.asset.json";
 import { NAP_DATA } from "@/components/NAPConsistency";
 
 const About = () => {
@@ -115,7 +116,8 @@ const About = () => {
         { "@type": "Person", "name": "Michelle Commons", "jobTitle": "Support Staff" },
         { "@type": "Person", "name": "Michelle Meredith", "jobTitle": "Support Staff" },
         { "@type": "Person", "name": "Mary Cooper", "jobTitle": "Support Staff" },
-        { "@type": "Person", "name": "Emery Pederson", "jobTitle": "Support Staff" }
+        { "@type": "Person", "name": "Emery Pederson", "jobTitle": "Support Staff" },
+        { "@type": "Person", "name": "Krystal McCleery", "jobTitle": "Marriage and Family Therapy Intern" }
       ],
       "sameAs": [
         "https://www.facebook.com/beyondeatingrecovery",
@@ -196,6 +198,14 @@ const About = () => {
       image: ginaParisi,
       link: "/about/gina-parisi",
       bio: "Gina is completing her MA in Marriage and Family Therapy at Lewis & Clark College. Her own recovery journey informs her somatic and Body Trust®-oriented approach, that helps clients reconnect with their bodies through compassion, curiosity, and embodied nurturance. Gina is passionate about supporting athletes in healing their relationship with food, movement, performance, and self-worth."
+    },
+    {
+      name: "Krystal McCleery",
+      title: "Marriage and Family Therapy Intern",
+      image: krystalMcCleery.url,
+      alt: "Krystal McCleery, Marriage and Family Therapy Intern",
+      link: "/about/krystal-mccleery",
+      bio: "Through collaborative, evidence-based therapy, I help people, couples, and families break out of repetitive cycles. Mindfulness, communication skills, and strategies that focus on finding answers are all part of sessions that are tailored to your needs."
     }
   ];
 
@@ -304,7 +314,7 @@ const About = () => {
                     <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent/20 group-hover:border-accent/40 transition-colors">
                       <img 
                         src={member.image} 
-                        alt={member.name}
+                        alt={member.alt || member.name}
                         className="w-full h-full object-cover"
                       />
                     </div>

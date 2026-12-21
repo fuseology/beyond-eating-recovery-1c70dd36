@@ -33,6 +33,7 @@ const routeTitles: Record<string, string> = {
   "anne-cuthbert": "Anne Cuthbert",
   "michelle-commons": "Michelle Commons",
   "bailey-benn": "Bailey Benn",
+  "krystal-mccleery": "Krystal McCleery",
   "sara-kranich": "Sara Kranich",
   "rachel-bennett": "Rachel Bennett",
   "annie-calhoun-randall": "Annie Calhoun Randall",
