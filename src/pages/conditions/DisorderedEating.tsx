@@ -1000,7 +1000,7 @@ const DisorderedEating = () => {
                   </div>
                   
                   <p className="text-xs mb-4 opacity-80">
-                    Office Hours: Monday - Friday, 9am - 5pm
+                    Office Hours: Monday - Friday, 9am - 6pm
                   </p>
                   
                   <Button className="w-full bg-accent hover:bg-accent/90 text-white">

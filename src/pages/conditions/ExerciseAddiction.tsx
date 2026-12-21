@@ -1673,7 +1673,7 @@ const ExerciseAddiction = () => {
                           (360) 726-4141
                         </a>
                       </div>
-                      <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-5pm</p>
+                      <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-6pm</p>
                       <p className="text-sm mb-4">Telehealth appointments available statewide.</p>
                       <p className="text-sm font-semibold mb-4">It's okay to rest. Your body deserves compassion.</p>
                       <Link to="/contact">

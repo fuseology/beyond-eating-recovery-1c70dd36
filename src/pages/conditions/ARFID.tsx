@@ -959,7 +959,7 @@ const ARFID = () => {
                 </div>
               </div>
 
-              <p className="text-xs opacity-75 mb-4">Monday - Friday: 9am - 5pm</p>
+              <p className="text-xs opacity-75 mb-4">Monday - Friday: 9am - 6pm</p>
 
               <Button asChild className="w-full bg-accent hover:bg-accent/90 text-white">
                 <Link to="/contact">Schedule Free Consultation</Link>

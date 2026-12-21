@@ -796,7 +796,7 @@ const BodyShame = () => {
                     <p>📞 Phone: (360) 726-4141</p>
                     <p>📍 Portland, OR & Vancouver, WA</p>
                     <p>💻 Teletherapy Available</p>
-                    <p className="text-xs opacity-90">Monday - Friday: 9am - 5pm</p>
+                    <p className="text-xs opacity-90">Monday - Friday: 9am - 6pm</p>
                   </div>
                   <Button className="w-full bg-accent hover:bg-accent/90 text-accent-foreground" asChild>
                     <Link to="/contact">Schedule Free Consultation</Link>

@@ -18,16 +18,16 @@ const SaraKranich = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Sara Kranich, MA | Professional Counselor Associate at Beyond Eating Recovery</title>
-        <meta name="description" content="Sara Kranich is a Professional Counselor Associate specializing in eating disorders, mindfulness, and trauma-informed care in Portland and Vancouver." />
+        <meta name="description" content="Sara Kranich is a Professional Counselor Associate specializing in eating disorders, mindfulness, and trauma-informed care in Portland." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/sara-kranich" />
         <meta property="og:title" content="Sara Kranich, MA | Professional Counselor Associate at Beyond Eating Recovery" />
-        <meta property="og:description" content="Professional Counselor Associate specializing in eating disorders, mindfulness, and trauma-informed care in Portland and Vancouver." />
+        <meta property="og:description" content="Professional Counselor Associate specializing in eating disorders, mindfulness, and trauma-informed care in Portland." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/sara-kranich" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/sara-kranich.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Sara Kranich, MA | Professional Counselor Associate at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Professional Counselor Associate specializing in eating disorders, mindfulness, and trauma-informed care in Portland and Vancouver." />
+        <meta name="twitter:description" content="Professional Counselor Associate specializing in eating disorders, mindfulness, and trauma-informed care in Portland." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/sara-kranich.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -67,7 +67,6 @@ const SaraKranich = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
-              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -766,7 +765,7 @@ const SaraKranich = () => {
           </h2>
           
           <p className="text-xl text-white mb-10 leading-relaxed">
-            I'm currently accepting new clients for individual therapy in Portland, Vancouver, and via telehealth throughout Oregon and Washington. Whether you're struggling with disordered eating, seeking mindfulness-based support, or ready to embrace your true self with confidence, I'm here to guide you with compassion and understanding.
+            I'm currently accepting new clients for individual therapy in Portland and via telehealth throughout Oregon and Washington. Whether you're struggling with disordered eating, seeking mindfulness-based support, or ready to embrace your true self with confidence, I'm here to guide you with compassion and understanding.
           </p>
           
           <div className="flex flex-wrap justify-center gap-4 mb-8">
@@ -779,7 +778,7 @@ const SaraKranich = () => {
           </div>
           
           <p className="text-white text-lg">
-            Email: intakes@beyondeatingrecovery.com | Portland office, with telehealth for Vancouver, WA | Telehealth: OR & WA
+            Email: intakes@beyondeatingrecovery.com | Portland, OR | Telehealth: OR & WA
           </p>
         </div>
       </section>

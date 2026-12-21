@@ -977,7 +977,7 @@ const AthletesEatingDisorders = () => {
                 <div className="mb-4">
                   <p className="font-semibold mb-2">Call us today:</p>
                   <p className="text-2xl font-bold mb-2">(360) 726-4141</p>
-                  <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-5pm</p>
+                  <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-6pm</p>
                   <p className="text-sm">Telehealth appointments available throughout Oregon and Washington.</p>
                 </div>
                 

@@ -1614,7 +1614,7 @@ const BodyDysmorphia = () => {
                           (360) 726-4141
                         </a>
                       </div>
-                      <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-5pm</p>
+                      <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-6pm</p>
                       <p className="text-sm mb-4">Telehealth appointments available statewide.</p>
                       <p className="text-sm font-semibold mb-4">BDD is highly treatable with the right approach.</p>
                       <Link to="/contact">

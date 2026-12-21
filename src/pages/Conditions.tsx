@@ -650,7 +650,7 @@ const Conditions = () => {
                   <AlertCircle className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                   <div>
                     <p className="font-semibold text-foreground mb-1">Office Hours</p>
-                    <p className="text-muted-foreground text-sm">Monday-Friday<br/>9am-5pm</p>
+                    <p className="text-muted-foreground text-sm">Monday-Friday<br/>9am-6pm</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

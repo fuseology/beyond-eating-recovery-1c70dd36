@@ -1149,7 +1149,7 @@ const EmotionalEating = () => {
                     </a>
                   </div>
                   <p className="text-sm mb-4">
-                    <strong>Office hours:</strong> Monday-Friday, 9am-5pm
+                    <strong>Office hours:</strong> Monday-Friday, 9am-6pm
                   </p>
                   <p className="text-sm mb-4">Telehealth appointments available statewide.</p>
                   <Button asChild variant="secondary" className="w-full mb-3">

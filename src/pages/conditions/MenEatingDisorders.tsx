@@ -968,7 +968,7 @@ const MenEatingDisorders = () => {
                           (360) 726-4141
                         </a>
                       </div>
-                      <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-5pm</p>
+                      <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-6pm</p>
                       <p className="text-sm mb-4">Telehealth appointments available throughout Oregon and Washington.</p>
                       <Link to="/contact">
                         <Button variant="secondary" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">

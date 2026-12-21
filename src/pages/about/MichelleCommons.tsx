@@ -48,7 +48,6 @@ const MichelleCommons = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
-              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -266,7 +265,7 @@ const MichelleCommons = () => {
               <Phone className="inline-block mr-2 h-6 w-6" />
               (360) 726-4141
             </p>
-            <p className="text-lg">Portland, OR & Vancouver, WA</p>
+            <p className="text-lg">Portland, OR</p>
             <p className="text-base text-white/90">Monday-Friday</p>
           </div>
           

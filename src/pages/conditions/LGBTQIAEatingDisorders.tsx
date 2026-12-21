@@ -981,7 +981,7 @@ const LGBTQIAEatingDisorders = () => {
                   <p className="font-semibold mb-2">Individual & Group Therapy:</p>
                   <p className="text-sm mb-2">Call us today:</p>
                   <p className="text-2xl font-bold mb-2">(360) 726-4141</p>
-                  <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-5pm</p>
+                  <p className="text-sm mb-2">Office hours: Monday-Friday, 9am-6pm</p>
                   <p className="text-sm">Telehealth available throughout Oregon & Washington</p>
                 </div>
 

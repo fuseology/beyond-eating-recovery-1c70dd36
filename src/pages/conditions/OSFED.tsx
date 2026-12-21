@@ -962,7 +962,7 @@ const OSFED = () => {
                   <Mail className="h-4 w-4 shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold">Office Hours</p>
-                    <p>Monday - Friday: 9am - 5pm</p>
+                    <p>Monday - Friday: 9am - 6pm</p>
                   </div>
                 </div>
               </div>

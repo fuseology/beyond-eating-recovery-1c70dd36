@@ -701,7 +701,7 @@ const BingeEatingDisorder = () => {
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="h-4 w-4" />
-                    <span>Monday - Friday: 9am - 5pm</span>
+                    <span>Monday - Friday: 9am - 6pm</span>
                   </div>
                 </div>
                 <Button className="w-full bg-[#f49a39] hover:bg-[#e38929] text-white" size="lg" asChild>

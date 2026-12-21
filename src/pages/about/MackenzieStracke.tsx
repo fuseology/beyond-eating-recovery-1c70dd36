@@ -14,16 +14,16 @@ const MackenzieStracke = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Mackenzie Stracke | Counseling Student Intern at Beyond Eating Recovery</title>
-        <meta name="description" content="Mackenzie Stracke is a graduate student intern at Beyond Eating Recovery, offering trauma-informed, HAES-aligned therapy for eating disorder recovery in Portland and Vancouver." />
+        <meta name="description" content="Mackenzie Stracke is a graduate student intern at Beyond Eating Recovery, offering trauma-informed, HAES-aligned therapy for eating disorder recovery in Portland." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/mackenzie-stracke" />
         <meta property="og:title" content="Mackenzie Stracke | Counseling Student Intern at Beyond Eating Recovery" />
-        <meta property="og:description" content="Graduate student intern offering trauma-informed, HAES-aligned therapy for eating disorder recovery in Portland and Vancouver." />
+        <meta property="og:description" content="Graduate student intern offering trauma-informed, HAES-aligned therapy for eating disorder recovery in Portland." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/mackenzie-stracke" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/mackenzie-stracke.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Mackenzie Stracke | Counseling Student Intern at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Graduate student intern offering trauma-informed, HAES-aligned therapy for eating disorder recovery in Portland and Vancouver." />
+        <meta name="twitter:description" content="Graduate student intern offering trauma-informed, HAES-aligned therapy for eating disorder recovery in Portland." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/mackenzie-stracke.jpg" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -62,7 +62,6 @@ const MackenzieStracke = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
-              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -129,7 +128,7 @@ const MackenzieStracke = () => {
                     (360) 726-4141
                   </p>
                   <p className="text-muted-foreground">
-                    Monday-Friday, 9am-5pm | Portland, OR & Vancouver, WA
+                    Monday-Friday, 9am-6pm | Portland, OR
                   </p>
                 </div>
               </div>
@@ -290,8 +289,8 @@ const MackenzieStracke = () => {
               <h3 className="text-2xl font-semibold text-primary mb-4">Contact Information</h3>
               <div className="space-y-2 text-foreground text-lg">
                 <p><strong>Phone:</strong> (360) 726-4141</p>
-                <p><strong>Office Hours:</strong> Monday-Friday, 9am-5pm</p>
-                <p><strong>Location:</strong> Serving Portland, OR and Vancouver, WA</p>
+                <p><strong>Office Hours:</strong> Monday-Friday, 9am-6pm</p>
+                <p><strong>Location:</strong> Serving Portland, OR</p>
                 <p><strong>Telehealth:</strong> Available throughout Oregon and Washington</p>
               </div>
             </div>

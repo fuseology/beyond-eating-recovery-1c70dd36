@@ -1116,7 +1116,7 @@ const CoOccurringIssues = () => {
               </div>
 
               <p className="text-sm mb-4 opacity-90">
-                <strong>Office Hours:</strong> Monday - Friday: 9am - 5pm
+                <strong>Office Hours:</strong> Monday - Friday: 9am - 6pm
               </p>
 
               <Button asChild className="w-full bg-accent hover:bg-accent/90 text-white">

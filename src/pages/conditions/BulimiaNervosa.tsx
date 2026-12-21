@@ -875,7 +875,7 @@ const BulimiaNervosa = () => {
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="h-4 w-4 text-primary" />
-                    <span>Monday–Friday: 9am–5pm</span>
+                    <span>Monday–Friday: 9am–6pm</span>
                   </div>
                 </div>
               </CardContent>

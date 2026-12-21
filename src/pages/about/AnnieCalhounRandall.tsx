@@ -18,16 +18,16 @@ const AnnieCalhounRandall = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Annie Calhoun Randall, MA | Professional Counselor at Beyond Eating Recovery</title>
-        <meta name="description" content="Annie Calhoun Randall is a Professional Counselor Associate and Athlete Specialist specializing in eating disorders, athlete nutrition, and holistic recovery in Portland and Vancouver." />
+        <meta name="description" content="Annie Calhoun Randall is a Professional Counselor Associate and Athlete Specialist specializing in eating disorders, athlete nutrition, and holistic recovery in Portland." />
         <link rel="canonical" href="https://www.beyondeatingrecovery.com/about/annie-calhoun-randall" />
         <meta property="og:title" content="Annie Calhoun Randall, MA | Professional Counselor at Beyond Eating Recovery" />
-        <meta property="og:description" content="Professional Counselor Associate and Athlete Specialist specializing in eating disorders, athlete nutrition, and holistic recovery in Portland and Vancouver." />
+        <meta property="og:description" content="Professional Counselor Associate and Athlete Specialist specializing in eating disorders, athlete nutrition, and holistic recovery in Portland." />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://www.beyondeatingrecovery.com/about/annie-calhoun-randall" />
         <meta property="og:image" content="https://www.beyondeatingrecovery.com/annie-calhoun-randall.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Annie Calhoun Randall, MA | Professional Counselor at Beyond Eating Recovery" />
-        <meta name="twitter:description" content="Professional Counselor Associate and Athlete Specialist specializing in eating disorders, athlete nutrition, and holistic recovery in Portland and Vancouver." />
+        <meta name="twitter:description" content="Professional Counselor Associate and Athlete Specialist specializing in eating disorders, athlete nutrition, and holistic recovery in Portland." />
         <meta name="twitter:image" content="https://www.beyondeatingrecovery.com/annie-calhoun-randall.webp" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -67,7 +67,6 @@ const AnnieCalhounRandall = () => {
             },
             "areaServed": [
               { "@type": "City", "name": "Portland", "containedInPlace": { "@type": "State", "name": "Oregon" } },
-              { "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "State", "name": "Washington" } },
               { "@type": "State", "name": "Oregon" },
               { "@type": "State", "name": "Washington" }
             ],
@@ -805,7 +804,7 @@ const AnnieCalhounRandall = () => {
             Ready to Begin Your Healing Journey?
           </h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto opacity-90">
-            I am currently on leave, but I will be accepting new clients for individual therapy in Portland, Vancouver, and via telehealth throughout Oregon and Washington starting in February of 2026. Whether you're an athlete struggling with food and performance, dealing with trauma, or seeking freedom from an eating disorder, I'm here to support you with empathy and compassion.
+            I am currently on leave, but I will be accepting new clients for individual therapy in Portland and via telehealth throughout Oregon and Washington starting in February of 2026. Whether you're an athlete struggling with food and performance, dealing with trauma, or seeking freedom from an eating disorder, I'm here to support you with empathy and compassion.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button size="lg" className="bg-[#f49a39] hover:bg-[#e88b28] text-white px-8 py-4 text-lg">
