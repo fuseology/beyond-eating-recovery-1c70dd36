@@ -18,6 +18,9 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import loveTreeImage from "@/assets/love-tree.png";
 import { NAP_DATA } from "@/components/NAPConsistency";
 
+// Holiday break: set to false to reopen the contact form (January 4, 2027).
+const CONTACT_FORM_CLOSED = true;
+
 const Contact = () => {
   const faqs = [
     {
@@ -294,23 +297,39 @@ const Contact = () => {
               <Card className="bg-secondary/30 border-2">
                 <CardHeader className="pb-4">
                   <h3 className="text-xl font-semibold text-primary">Contact Us</h3>
-                  <p className="text-muted-foreground">Fill out the form below and we'll get back to you as soon as possible.</p>
+                  {!CONTACT_FORM_CLOSED && (
+                    <p className="text-muted-foreground">Fill out the form below and we'll get back to you as soon as possible.</p>
+                  )}
                 </CardHeader>
               <CardContent>
-                <div className="w-full overflow-hidden rounded-lg">
-                  <iframe 
-                    src="https://docs.google.com/forms/d/e/1FAIpQLSf5G_XyoAlB6O7ECXC6R5q80N6h_Kv2Dtb_VIrX9NsAc-F6lw/viewform?embedded=true&v=2" 
-                    width="100%" 
-                    height="3147" 
-                    frameBorder="0" 
-                    marginHeight={0} 
-                    marginWidth={0}
-                    title="Contact Form"
-                    className="w-full"
-                  >
-                    Loading…
-                  </iframe>
-                </div>
+                {CONTACT_FORM_CLOSED ? (
+                  <div>
+                    <div role="status" className="rounded-lg border-2 border-accent bg-accent/10 p-6 text-foreground">
+                      <h4 className="text-xl font-semibold text-primary mb-3">Holiday Break Notice</h4>
+                      <p className="text-lg leading-relaxed">
+                        Our office will be taking a temporary holiday break and will pause all submissions until January 4th. We look forward to supporting you and wish you a wonderful holiday season.
+                      </p>
+                    </div>
+                    <p className="mt-4 text-base font-medium text-foreground/80">
+                      If in crisis please contact 911 or go to your nearest emergency room.
+                    </p>
+                  </div>
+                ) : (
+                  <div className="w-full overflow-hidden rounded-lg">
+                    <iframe 
+                      src="https://docs.google.com/forms/d/e/1FAIpQLSf5G_XyoAlB6O7ECXC6R5q80N6h_Kv2Dtb_VIrX9NsAc-F6lw/viewform?embedded=true&v=2" 
+                      width="100%" 
+                      height="3147" 
+                      frameBorder="0" 
+                      marginHeight={0} 
+                      marginWidth={0}
+                      title="Contact Form"
+                      className="w-full"
+                    >
+                      Loading…
+                    </iframe>
+                  </div>
+                )}
               </CardContent>
               </Card>
             </div>
